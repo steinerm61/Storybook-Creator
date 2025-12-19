@@ -1,0 +1,5 @@
+{
+  "name": "Magic Storybook Generator",
+  "description": "Generates a custom illustrated storybook with consistent characters based on user topics.",
+  "requestFramePermissions": []
+}
